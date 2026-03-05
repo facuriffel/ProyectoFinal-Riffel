@@ -1,0 +1,84 @@
+.card {
+  animation: fadeUp 0.4s ease both;
+}
+
+.card:nth-child(2)  { animation-delay: 0.05s; }
+.card:nth-child(3)  { animation-delay: 0.10s; }
+.card:nth-child(4)  { animation-delay: 0.15s; }
+.card:nth-child(5)  { animation-delay: 0.20s; }
+.card:nth-child(6)  { animation-delay: 0.25s; }
+.card:nth-child(7)  { animation-delay: 0.30s; }
+.card:nth-child(8)  { animation-delay: 0.35s; }
+
+/* ── Imagen ──────────────────────────────────────────────────── */
+.imageWrapper {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  background-color: var(--color-bg-alt);
+  margin-bottom: 16px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.imageWrapper:hover .image {
+  transform: scale(1.04);
+}
+
+/* ── Badges ──────────────────────────────────────────────────── */
+.soldOut,
+.lastUnits {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+}
+
+.soldOut {
+  background-color: var(--color-text);
+  color: var(--color-white);
+}
+
+.lastUnits {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+}
+
+/* ── Info ────────────────────────────────────────────────────── */
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.name {
+  font-size: 0.88rem;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.name a {
+  color: var(--color-text);
+  transition: color var(--transition);
+}
+
+.name a:hover {
+  color: var(--color-accent);
+}
+
+.price {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--color-text);
+}

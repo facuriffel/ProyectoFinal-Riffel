@@ -1,0 +1,29 @@
+.widget {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: var(--color-text);
+  transition: color var(--transition);
+  padding: 4px;
+}
+
+.widget:hover {
+  color: var(--color-accent);
+}
+
+.badge {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  font-size: 0.6rem;
+  font-weight: 600;
+  min-width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.2s ease;
+}

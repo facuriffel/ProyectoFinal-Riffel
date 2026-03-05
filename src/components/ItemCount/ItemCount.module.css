@@ -1,0 +1,62 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+/* ── Contador ────────────────────────────────────────────────── */
+.counter {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  width: fit-content;
+}
+
+.btn {
+  width: 44px;
+  height: 44px;
+  font-size: 1.1rem;
+  color: var(--color-text);
+  background: transparent;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.btn:hover:not(:disabled) {
+  background-color: var(--color-text);
+  color: var(--color-white);
+}
+
+.btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.qty {
+  width: 48px;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-left: 1px solid var(--color-border);
+  border-right: 1px solid var(--color-border);
+  padding: 0 8px;
+  line-height: 44px;
+}
+
+/* ── Botón agregar ───────────────────────────────────────────── */
+.addBtn {
+  width: 100%;
+  padding: 14px 32px;
+  background-color: var(--color-text);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background-color var(--transition);
+}
+
+.addBtn:hover {
+  background-color: var(--color-accent);
+}
